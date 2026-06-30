@@ -1,0 +1,7 @@
+@extends('layouts.app')
+@section('title','Tambah Jadwal')
+@section('content')
+<div class="card"><h3>Tambah Jadwal</h3><form method="POST" action="{{ route('jadwal.store') }}">@csrf
+<div class="form-grid"><div class="form-group"><label>Mata Kuliah</label><select name="kode_matakuliah" required><option value="">Pilih mata kuliah</option>@foreach($mataKuliahs as $mk)<option value="{{ $mk->kode_matakuliah }}" @selected(old('kode_matakuliah')==$mk->kode_matakuliah)>{{ $mk->nama_matakuliah }}</option>@endforeach</select></div><div class="form-group"><label>Dosen</label><select name="nidn" required><option value="">Pilih dosen</option>@foreach($dosens as $dosen)<option value="{{ $dosen->nidn }}" @selected(old('nidn')==$dosen->nidn)>{{ $dosen->nama }}</option>@endforeach</select></div><div class="form-group"><label>Kelas</label><input name="kelas" value="{{ old('kelas') }}" maxlength="1" placeholder="A/B/C" required></div><div class="form-group"><label>Hari</label><select name="hari" required>@foreach(['Senin','Selasa','Rabu','Kamis','Jumat','Sabtu'] as $hari)<option value="{{ $hari }}" @selected(old('hari')==$hari)>{{ $hari }}</option>@endforeach</select></div><div class="form-group"><label>Jam</label><input name="jam" value="{{ old('jam') }}" placeholder="08.00-10.30" required></div></div>
+<button class="btn btn-primary">Simpan</button> <a class="btn btn-secondary" href="{{ route('jadwal.index') }}">Kembali</a></form></div>
+@endsection
