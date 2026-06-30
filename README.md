@@ -1,4 +1,4 @@
-# SIAKAD Sederhana Laravel
+# SIAKAD Sederhana tubes pak lalan
 
 Aplikasi Sistem Informasi Akademik sederhana berbasis Laravel untuk tugas besar Web II IF53413.
 
@@ -54,9 +54,6 @@ Buka browser:
 ```text
 http://127.0.0.1:8000
 ```
-
-## Screenshot
-Masukkan screenshot halaman aplikasi ke folder `screenshots`.
 
 ## Link Hosting
 Isi link hosting jika sudah dideploy.
